@@ -1,4 +1,8 @@
-> *Scientia ac labore, coram populo, pro bono publico*
+<center>
+
+![](assets/img/logo.png)
+
+</center>
 
 # A Template for A Reproducible Research Website
 
