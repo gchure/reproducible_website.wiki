@@ -9,7 +9,7 @@
 
 ### [Architecture](architecture)
 * [Configuration file](architecture#config)
-* [About your project](architecture#about)
+* [Describing your project](architecture#about)
 * [Adding authors](architecture#authors)
 * [Adding data, code, and figures](architecture#code-data)
 * [Adding interactive figures](architecture#interactives)
