@@ -1,28 +1,28 @@
 ### Home
-* [About this repository](home.md)
+* [About this repository](home)
 
 ### Installation
-* [Installing Jekyll locally](installation.md#jekyll)
-* [Using as a stand-alone website](installation.md#stand-alone)
-* [Using as a branch in another repository](installation.md#branch)
-* [Deploying your website](installation.md#deploying)
+* [Installing Jekyll locally](installation#jekyll)
+* [Using as a stand-alone website](installation#stand-alone)
+* [Using as a branch in another repository](installation#branch)
+* [Deploying your website](installation#deploying)
 
 ### Architecture
-* [Configuration file](architecture.md#config)
-* [About your project](architecture.md#about)
-* [Adding authors](architecture.md#authors)
-* [Adding data, code, and figures](architecture.md#code-data)
-* [Adding interactive figures](architecture.md#interactives)
+* [Configuration file](architecture#config)
+* [About your project](architecture#about)
+* [Adding authors](architecture#authors)
+* [Adding data, code, and figures](architecture#code-data)
+* [Adding interactive figures](architecture#interactives)
 
 ### Customization
-* [Adding a new page](customization.md#new-page)
-* [Changing colors](customization.md#colors)
-* [Adding photos](customization.md#photos)
-* [Linking to social accounts](customization.md#links)
+* [Adding a new page](customization#new-page)
+* [Changing colors](customization#colors)
+* [Adding photos](customization#photos)
+* [Linking to social accounts](customization#links)
 
 ### Troubleshooting
-* [No styling is showing](troubleshooting.md#no-css)
-* [Some links are broken](troubleshooting.md#broken-links)
+* [No styling is showing](troubleshooting#no-css)
+* [Some links are broken](troubleshooting#broken-links)
 
 
 ### Recommended Reading
