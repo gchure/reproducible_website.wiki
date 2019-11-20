@@ -1,5 +1,5 @@
 ### Home
-* About this repository
+* [About this repository](home.md)
 
 ### Installation
 * [Installing Jekyll locally](installation.md#jekyll)
