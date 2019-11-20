@@ -3,7 +3,7 @@
 
 ### [Installation](installation)
 * [Installing Jekyll locally](installation#jekyll)
-* [Using as a stand-alone website](installation#stand-alone)
+* [Using as a stand-alone website](stand-alone)
 * [Using as a branch in another repository](installation#branch)
 * [Deploying your website](installation#deploying)
 
