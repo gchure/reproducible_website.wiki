@@ -1,7 +1,7 @@
 # Installing and Using Jekyll
-This template is based on the [Jekyll]() framework for simple production and release of *static* websites. 
-To deploy locally, you must have a [Ruby development environment]() installed as
-well as the actual [Jekyll]() framework. Assuming you have a Ruby environment installed locally, Jekyll can be installed via 
+This template is based on the [Jekyll](https://jekyllrb.com/) framework for simple production and release of *static* websites. 
+To deploy locally, you must have a [Ruby development environment](https://jekyllrb.com/docs/installation/) installed as
+well as the actual Jekyll framework. Assuming you have a Ruby environment installed locally, Jekyll can be installed via 
 
 ```
 gem install jekyll bundler
