@@ -11,9 +11,18 @@ This folder contains an array of data files in [`yaml`]() format, which is a hum
 
 ### `_includes/`
 This folder contains `HTML` files that form the guts of the website. 
-<warning>
-These files don't need to be edited for a basic usage of this website. They are easy to break, so don't touch unless you know what you are doing.
-</warning>
+
+
+> :warning: These files don't need to be edited for a basic usage of this website. They are easy to break, so don't touch unless you know what you are doing.
+
 
 ### `_layouts/`
-Contains `HTML` files that define the layout and content formatting of website pages. ***These files don't need to be edited for a basic usage of this website. They are easy to break, so don't touch unless you know what you are doing.***
+Contains `HTML` files that define the layout and content formatting of website pages. 
+
+> :warning: These files don't need to be edited for a basic usage of this website. They are easy to break, so don't touch unless you know what you are doing.
+
+### `_site/`
+The actual generated website. These folders should **never** be modified. If you modify them, they will be overwritten upon the next build of the website, erasing the hours of your life you spent on getting something centered in the middle of a `div`.
+
+### `assets/`
+This folder contains all non-text materials associated with your work. This includes figures, PDFs of your paper,
