@@ -8,11 +8,11 @@
 * [Deploying your website](installation#deploying)
 
 ### [Architecture](architecture)
-* [Configuration file](architecture#config)
-* [Describing your project](architecture#about)
-* [Adding authors](architecture#authors)
-* [Adding data, code, and figures](architecture#code-data)
-* [Adding interactive figures](architecture#interactives)
+* [Configuration file](configuration)
+* [Describing your project](about)
+* [Adding authors](authors)
+* [Adding data, code, and figures](code_and_data)
+* [Adding interactive figures](interactives)
 
 ### Customization
 * [Adding a new page](customization#new-page)
