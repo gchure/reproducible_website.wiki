@@ -1,8 +1,4 @@
-<center>
-
-![](assets/img/logo.png)
-
-</center>
+> *Scientia ac labore, coram populo, pro bono publico*
 
 # A Template for A Reproducible Research Website
 
@@ -13,4 +9,4 @@ Over the course of my Ph.D. work, I developed a way to use GitHub and GitHub pag
 
 # How to use
 
-This template can be used either as a stand-alone website or be included as a branch in another repository. Both of these use cases are described in this wiki. 
+This template can be used either as a stand-alone website or be included as a branch in another repository. Both of these use cases are described in this wiki, along with information about populating the website with your information. 
