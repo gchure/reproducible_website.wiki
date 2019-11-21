@@ -4,9 +4,9 @@ CSS is a nasty beast. To that end, I have simplified this template such that you
 
 ```css
 :root {
-    --primary-color: #FF6C0c; /* Primary link color (orange in the template)
-    --secondary-color: #3c3c3c; /* Hovering color for orange links (dark grey  in template)
-    --tertiary-color: #4b4b4b; /* Light grey for the headings
+    --primary-color: #FF6C0c; /* Primary link color (orange in the template) */
+    --secondary-color: #3c3c3c; /* Hovering color for orange links (dark grey  in template) */
+    --tertiary-color: #4b4b4b; /* Light grey for the headings */
   }
 ```
 
