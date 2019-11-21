@@ -68,3 +68,13 @@ Once you have set up the website to your liking, it's time to make it live! If y
 
 
 1. Navigate to the settings page of your repository. 
+
+2. Scroll down to the "GitHub Pages" section
+
+3. From the dropdown menu under `Source`, select the branch of your repository where the template lives. If you are using this template as a stand-alone website, select the **`master`** branch. If you are working in the branch of another repository, select the **`gh-pages`** branch. 
+
+4. Do **not** select a theme. The theme is prepackaged with this template. 
+
+5. Click `publish`. Once hosted, you will be able to see your website at the address `https://[username].github.io/[project_name]`. 
+
+If this works, but your page is broken (meaning you reach a 404 page or if all styling is gone), please see the [troubleshooting page](troubleshooting) for tips. 
