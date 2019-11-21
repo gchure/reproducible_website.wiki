@@ -22,7 +22,8 @@ General information `README` file for the repository. This file *should* be modi
 ### `_data`
 This folder contains an array of data files in [`yaml`]() format, which is a human and computer readable data structure. These files are ... 
 * **`about.yaml`** \| Contains information about your project that will appear on the website homepage, including title, authors, abstract, summary, and acknowledgment sections. 
-* **`code.yaml`** \| Contains information about the code and data used in your work and the computing environment. 
+* **`code.yaml`** \| Contains information about the code used in your work. 
+* **`datasets.yaml`** \| Contains information about the datasets in your work.
 * **`figures.yaml`** \| Contains information about each figure in your work with descriptions of a) what is shown b) a link to the code used to generate it and c) links to necessary data sets to reproduce the work locally. 
 * **`people.yaml`** \| More detailed information about the authors, including position, headshots, links, and institutes. 
 
