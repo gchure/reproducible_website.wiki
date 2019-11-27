@@ -23,7 +23,9 @@ url: "https://username.github.io"
 baseurl: "/project"
 ```
 
-Here, the `url` is the address of your root website. If you are hosting on [GitHub Pages]() (as I suggest you do), the `baseurl` should be set to `https://[your username].github.io`. The `baseurl` is the *subpath* of your website where this project will live. **If this is your first/only website,  this should be set to blank,
+Here, the `url` is the address of your root website. If you are hosting on [GitHub Pages]() (as I suggest you do), the `baseurl` should be set to `https://[your username].github.io`. The `baseurl` is the *subpath* of your website where this project will live.
+
+> :warning: :warning: :warning: If this is your first website or you are having trouble seeing your build, change both `baseurl` and `url` to empty strings, `""`. :warning: :warning: :warning:
 
 ```yaml
 baseurl: "" # Set to blank if this is the first/only website.
