@@ -27,10 +27,6 @@ Here, the `url` is the address of your root website. If you are hosting on [GitH
 
 > :warning: :warning: :warning: If this is your first website or you are having trouble seeing your build, change both `baseurl` and `url` to empty strings, `""`. :warning: :warning: :warning:
 
-```yaml
-baseurl: "" # Set to blank if this is the first/only website.
-```
-
 ### Social Icons and Google Analytics
 
 At the bottom of the sidebar of the website is a region entitled "Contact". You can add your Twitter and GitHub handles as well as a link to your email. You can do so by editing the following lines
